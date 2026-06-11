@@ -115,7 +115,7 @@ public class Main {
         //MEtodo reduce
         int total = randomUsersList.stream().map(User::getAge).reduce(0, Integer::sum);
 
-        //Metodo collet
+        //Metodo collect
         int total2 = randomUsersList.stream().collect(Collectors.summingInt(User::getAge));
 
         //Questa è la versione del MapTo
